@@ -74,6 +74,19 @@ This project is designed to be **stateless**. It does not store user accounts, s
 
 This project is licensed under the MIT License.
 
+## 📥 Download
+
+Clone the repository:
+
+```bash
+git clone https://github.com/utsav-02-20/Code-Compiler.git
+cd Code-Compiler
+```
+
+Or download it directly from GitHub:
+
+👉 **https://github.com/utsav-02-20/Code-Compiler**
+
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
